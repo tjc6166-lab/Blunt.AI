@@ -1,0 +1,1 @@
+The Blunt.AI project is about bringing and aggressive stance on red teaming. Its design is to find the breeches that other systems cant, finding the one small detail that stands out as normal operation, but isnt. that one 2:00am back-up or failed login that a systems could flag as routine. 
